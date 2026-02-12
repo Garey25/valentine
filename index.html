@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Valentine Proposal</title>
+    <style>
+        body {
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            color: white;
+            margin-top: 100px;
+            overflow: hidden;
+        }
+
+        h1 {
+            font-size: 3em;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            margin: 20px;
+            transition: 0.3s;
+        }
+
+        #yesBtn {
+            background-color: #ff0055;
+            color: white;
+        }
+
+        #yesBtn:hover {
+            background-color: #ff3366;
+        }
+
+        #noBtn {
+            background-color: white;
+            color: #ff0055;
+            position: absolute;
+        }
+
+        #message {
+            margin-top: 40px;
+            font-size: 24px;
+            display: none;
+        }
+
+        .heart {
+            font-size: 50px;
+            animation: float 2s infinite ease-in-out alternate;
+        }
+
+        @keyframes float {
+            from { transform: translateY(0px); }
+            to { transform: translateY(-20px); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="heart">❤️</div>
+    <h1>Dear My Love,</h1>
+    <h2>Will you be my Valentine, baby? 💕</h2>
+
+    <button class="btn" id="yesBtn" onclick="sayYes()">Yes 💖</button>
+    <button class="btn" id="noBtn" onmouseover="moveButton()">No 😢</button>
+
+    <div id="message">
+        Im so happy darling! I love you so much! ❤️
+    </div>
+
+    <script>
+        function moveButton() {
+            var btn = document.getElementById("noBtn");
+            var x = Math.random() * (window.innerWidth - 100);
+            var y = Math.random() * (window.innerHeight - 100);
+            btn.style.left = x + "px";
+            btn.style.top = y + "px";
+        }
+
+        function sayYes() {
+            document.getElementById("message").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
